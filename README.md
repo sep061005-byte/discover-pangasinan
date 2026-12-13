@@ -4,7 +4,7 @@
 
 Discover Pangasinan is a tourism-focused web application that showcases the beautiful destinations, rich culture, and local heritage of Pangasinan, Philippines.
 
-🌐 **[VISIT DISCOVER PANGASINAN](https://jaymarkk.github.io/discover-pangasinan/)**
+🌐 **[VISIT DISCOVER PANGASINAN](https://sep061005-byte.github.io/discover-pangasinan/)**
 
 ---
 
@@ -43,7 +43,7 @@ Make sure you have installed:
 Clone the repository:
 
 ```bash
-git clone https://github.com/Jaymarkk/discover-pangasinan.git
+git clone https://github.com/sep061005-byte/discover-pangasinan.git
 ```
 
 Navigate to the project directory:
@@ -94,7 +94,7 @@ Every push to the configured deployment branch triggers the deployment workflow.
 **Category:** Tourism Website  
 **Framework:** Nuxt.js  
 **Hosting:** GitHub Pages  
-**Repository:** [discover-pangasinan](https://github.com/Jaymarkk/discover-pangasinan)
+**Repository:** [discover-pangasinan](https://github.com/sep061005-byte/discover-pangasinan)
 
 ---
 
