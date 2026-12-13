@@ -4,7 +4,7 @@
 
 Discover Pangasinan is a tourism-focused web application that showcases the beautiful destinations, rich culture, and local heritage of Pangasinan, Philippines.
 
-🌐 **[VISIT DISCOVER PANGASINAN](https://sep061005-byte.github.io/discover-pangasinan/)**
+🌐 **[VISIT DISCOVER PANGASINAN](https://jaymarkk.github.io/discover-pangasinan/)**
 
 ---
 
@@ -103,3 +103,4 @@ Every push to the configured deployment branch triggers the deployment workflow.
 Created to showcase the natural attractions, culture, and heritage of Pangasinan, Philippines.
 
 **Discover Pangasinan — Experience the Beauty of the Province.**
+
