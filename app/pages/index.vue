@@ -47,7 +47,7 @@ const destinations = [
 
     <!-- Destinations Section -->
     <section id="destinations" class="section">
-      <div class="container">
+      <div class="container destinations-panel">
 
         <div class="section-heading">
           <p class="eyebrow">
@@ -176,6 +176,8 @@ const destinations = [
 <style scoped>
 .section {
   padding: 72px 0;
+  background: transparent;
+  scroll-margin-top: 16px;
 }
 
 .container {
@@ -190,7 +192,7 @@ const destinations = [
 
 .eyebrow {
   margin: 0 0 10px;
-  color: #087f5b;
+  color: var(--primary);
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -203,11 +205,11 @@ h2 {
 }
 
 .section-heading p:last-child {
-  color: #5f706a;
+  color: var(--muted);
 }
 
 .about-content > p:not(.eyebrow) {
-  color: #5f706a;
+  color: var(--muted);
 }
 
 .destination-grid {
@@ -215,12 +217,41 @@ h2 {
   gap: 20px;
 }
 
+.destinations-panel {
+  max-width: 1040px;
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid var(--glass-panel-border);
+  border-radius: var(--glass-panel-radius);
+  background: var(--glass-panel-fill);
+  box-shadow: var(--glass-panel-shadow);
+  backdrop-filter: blur(var(--glass-panel-blur));
+  -webkit-backdrop-filter: blur(var(--glass-panel-blur));
+}
+
 .about-section {
-  background: white;
+  background: transparent;
+  backdrop-filter: none;
 }
 
 .about-content {
-  max-width: 900px;
+  max-width: 1040px;
+  padding: clamp(28px, 5vw, 56px);
+  border: 1px solid var(--glass-panel-border);
+  border-radius: var(--glass-panel-radius);
+  background: var(--glass-panel-fill);
+  box-shadow: var(--glass-panel-shadow);
+  backdrop-filter: blur(var(--glass-panel-blur));
+  -webkit-backdrop-filter: blur(var(--glass-panel-blur));
+}
+
+.about-content h2 {
+  max-width: 720px;
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
 }
 
 .features {
@@ -233,8 +264,11 @@ h2 {
   display: flex;
   gap: 15px;
   padding: 20px;
-  border: 1px solid #dce7e3;
+  border: 1px solid var(--glass-border);
   border-radius: 14px;
+  background: rgba(255, 255, 255, 0.54);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(var(--glass-blur));
 }
 
 .feature > span {
@@ -247,7 +281,7 @@ h2 {
 
 .feature p {
   margin: 0;
-  color: #5f706a;
+  color: var(--muted);
 }
 
 @media (min-width: 700px) {

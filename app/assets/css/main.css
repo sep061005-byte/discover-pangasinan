@@ -1,11 +1,20 @@
 :root {
-  --primary: #087f5b;
-  --primary-dark: #075b42;
-  --accent: #f4b942;
-  --background: #ffffff;
-  --text: #129c77;
-  --muted: #047a51;
-  --border: #dce7e3;
+  --primary: #1b654e;
+  --primary-dark: #123f34;
+  --accent: #d4ae68;
+  --background: #f7f5ed;
+  --text: #1d3831;
+  --muted: #5d7068;
+  --border: rgba(37, 75, 62, 0.16);
+  --glass-fill: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.8);
+  --glass-shadow: 0 12px 32px rgba(29, 56, 49, 0.1);
+  --glass-blur: 14px;
+  --glass-panel-fill: rgba(255, 253, 247, 0.78);
+  --glass-panel-border: rgba(255, 255, 255, 0.84);
+  --glass-panel-radius: 28px;
+  --glass-panel-shadow: 0 24px 70px rgba(29, 56, 49, 0.16);
+  --glass-panel-blur: 20px;
 }
 
 * {
@@ -18,7 +27,6 @@ html {
 
 body {
   margin: 0;
-
   font-family:
     system-ui,
     -apple-system,
@@ -29,6 +37,8 @@ body {
   color: var(--text);
   background: var(--background);
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 a {
@@ -43,6 +53,15 @@ a {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
 

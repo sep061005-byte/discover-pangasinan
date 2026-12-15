@@ -1,7 +1,7 @@
 <template>
   <main class="contact-page">
     <section class="contact-section">
-      <div class="container">
+      <div class="container contact-panel">
 
         <div class="heading">
           <p class="eyebrow">GET IN TOUCH</p>
@@ -140,11 +140,11 @@ function submitForm() {
 <style scoped>
 .contact-page {
   min-height: 100vh;
-  background: #f8faf9;
+  background: transparent;
 }
 
 .contact-section {
-  padding: 80px 0;
+  padding: 72px 0;
 }
 
 .container {
@@ -152,15 +152,26 @@ function submitForm() {
   margin: auto;
 }
 
+.contact-panel {
+  max-width: 1040px;
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid var(--glass-panel-border);
+  border-radius: var(--glass-panel-radius);
+  background: var(--glass-panel-fill);
+  box-shadow: var(--glass-panel-shadow);
+  backdrop-filter: blur(var(--glass-panel-blur));
+  -webkit-backdrop-filter: blur(var(--glass-panel-blur));
+}
+
 .heading {
   max-width: 700px;
-  margin-bottom: 45px;
+  margin-bottom: 36px;
 }
 
 .eyebrow {
   margin: 0 0 10px;
 
-  color: #087f5b;
+  color: var(--primary);
 
   font-size: 0.8rem;
   font-weight: 800;
@@ -171,7 +182,7 @@ function submitForm() {
 h1 {
   margin: 0 0 15px;
 
-  color: #17352d;
+  color: var(--text);
 
   font-size: clamp(2.5rem, 7vw, 4rem);
 
@@ -181,7 +192,7 @@ h1 {
 .heading > p:last-child {
   margin: 0;
 
-  color: #5f706a;
+  color: var(--muted);
 
   font-size: 1.05rem;
 }
@@ -193,27 +204,23 @@ h1 {
 
 .contact-info,
 .contact-form {
-  padding: 30px;
-
-  background: white;
-
-  border: 1px solid #dce7e3;
-
+  padding: clamp(20px, 3vw, 30px);
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
   border-radius: 20px;
-
-  box-shadow: 0 8px 25px rgba(23, 53, 45, 0.06);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(var(--glass-blur));
 }
 
 .contact-info h2 {
   margin: 0 0 12px;
-
-  color: #17352d;
+  color: var(--text);
 }
 
 .contact-info > p {
   margin-bottom: 30px;
 
-  color: #5f706a;
+  color: var(--muted);
 }
 
 .info-item {
@@ -231,13 +238,13 @@ h1 {
 .info-item h3 {
   margin: 0 0 3px;
 
-  color: #17352d;
+  color: var(--text);
 }
 
 .info-item p {
   margin: 0;
 
-  color: #5f706a;
+  color: var(--muted);
 }
 
 .contact-form {
@@ -249,7 +256,7 @@ h1 {
 .contact-form label {
   margin-top: 8px;
 
-  color: #17352d;
+  color: var(--text);
 
   font-weight: 700;
 }
@@ -260,13 +267,10 @@ h1 {
 
   padding: 13px 15px;
 
-  border: 1px solid #dce7e3;
-
+  border: 1px solid rgba(37, 75, 62, 0.2);
   border-radius: 10px;
-
-  background: #ffffff;
-
-  color: #17352d;
+  background: rgba(255, 255, 255, 0.64);
+  color: var(--text);
 
   font: inherit;
 
@@ -279,9 +283,8 @@ h1 {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #087f5b;
-
-  box-shadow: 0 0 0 3px rgba(8, 127, 91, 0.12);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(27, 101, 78, 0.16);
 }
 
 .contact-form button {
@@ -289,12 +292,9 @@ h1 {
 
   padding: 14px 20px;
 
-  border: none;
-
+  border: 1px solid rgba(255, 255, 255, 0.42);
   border-radius: 10px;
-
-  background: #087f5b;
-
+  background: rgba(27, 101, 78, 0.9);
   color: white;
 
   font: inherit;
@@ -307,15 +307,14 @@ h1 {
 }
 
 .contact-form button:hover {
-  background: #075b42;
-
+  background: rgba(18, 63, 52, 0.96);
   transform: translateY(-1px);
 }
 
 .success {
   margin: 10px 0 0;
 
-  color: #087f5b;
+  color: var(--primary);
 
   font-weight: 700;
 

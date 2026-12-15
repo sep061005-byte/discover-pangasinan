@@ -31,30 +31,6 @@
 
       </div>
 
-      <div class="culture-card">
-
-        <div>
-          <strong>🌊</strong>
-          <span>Natural Beauty</span>
-        </div>
-
-        <div>
-          <strong>🏛️</strong>
-          <span>Heritage</span>
-        </div>
-
-        <div>
-          <strong>🍽️</strong>
-          <span>Local Cuisine</span>
-        </div>
-
-        <div>
-          <strong>🎭</strong>
-          <span>Traditions</span>
-        </div>
-
-      </div>
-
     </div>
 
   </section>
@@ -63,8 +39,9 @@
 <style scoped>
 .culture-section {
   padding: 72px 0;
-  background: #075b42;
-  color: white;
+  background: transparent;
+  color: var(--text);
+  scroll-margin-top: 16px;
 }
 
 .container {
@@ -73,12 +50,18 @@
 }
 
 .culture-content {
-  display: grid;
-  gap: 40px;
+  max-width: 1040px;
+  padding: clamp(28px, 5vw, 56px);
+  border: 1px solid var(--glass-panel-border);
+  border-radius: var(--glass-panel-radius);
+  background: var(--glass-panel-fill);
+  box-shadow: var(--glass-panel-shadow);
+  backdrop-filter: blur(var(--glass-panel-blur));
+  -webkit-backdrop-filter: blur(var(--glass-panel-blur));
 }
 
 .eyebrow {
-  color: #b9f0d9;
+  color: var(--primary);
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -86,56 +69,34 @@
 
 h2 {
   margin: 0 0 14px;
-  font-size: clamp(2rem, 6vw, 3.2rem);
-  line-height: 1.1;
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
 }
 
 .culture-section p {
-  color: #d7e9e2;
+  color: var(--muted);
 }
 
 .button {
   display: inline-block;
   margin-top: 15px;
   padding: 13px 20px;
-  border-radius: 10px;
-  background: white;
-  color: #075b42;
+  border: 1px solid var(--glass-panel-border);
+  border-radius: 999px;
+  background: rgba(255, 250, 240, 0.94);
+  color: #123f34;
   text-decoration: none;
   font-weight: 700;
+  transition: background 180ms ease, transform 180ms ease;
 }
 
-.culture-card {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
+.button:hover {
+  background: #fff;
+  transform: translateY(-2px);
 }
 
-.culture-card div {
-  min-height: 130px;
-  padding: 20px;
-  border: 1px solid rgba(255,255,255,0.2);
-  border-radius: 15px;
-  background: rgba(255,255,255,0.08);
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 8px;
-}
-
-.culture-card strong {
-  font-size: 2rem;
-}
-
-.culture-card span {
-  font-weight: 700;
-}
-
-@media (min-width: 700px) {
-  .culture-content {
-    grid-template-columns: 1.2fr 1fr;
-    align-items: center;
-  }
-}
 </style>

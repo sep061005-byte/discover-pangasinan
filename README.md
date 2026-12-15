@@ -20,6 +20,10 @@ The platform highlights selected destinations and provides visitors with an oppo
 - **Cape Bolinao Lighthouse** – Bolinao
 - **Balungao Hot Spring** – Balungao
 
+### Homepage Hero Photo
+
+The Hundred Islands hero photo is by Elmer nev valenzuela, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hundred_Islands_National_Park,_Pangasinan.jpg), and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image was resized for web display.
+
 ## Technology Stack
 
 - **Nuxt 4** – Application framework

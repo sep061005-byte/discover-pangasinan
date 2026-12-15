@@ -43,11 +43,18 @@ defineProps({
 
 <style scoped>
 .destination-card {
-  background: white;
-  border: 1px solid #dce7e3;
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
   border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(var(--glass-blur));
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.destination-card:hover {
+  box-shadow: 0 18px 40px rgba(29, 56, 49, 0.14);
+  transform: translateY(-4px);
 }
 
 .destination-image {
@@ -69,7 +76,7 @@ defineProps({
 
 .location {
   margin-bottom: 5px;
-  color: #087f5b;
+  color: var(--primary);
   font-size: 0.85rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -81,15 +88,16 @@ h3 {
 }
 
 .card-content p {
-  color: #5f706a;
+  color: var(--muted);
 }
 
 .learn-more {
   display: inline-block;
   margin-top: 8px;
-  color: #087f5b;
+  color: var(--primary);
   font-weight: 700;
   text-decoration: none;
+  text-underline-offset: 4px;
 }
 
 .learn-more:hover {
